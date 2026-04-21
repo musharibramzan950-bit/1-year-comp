@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CS Class XI — Complete Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@300;400;600;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== HEADER / NAV ========== -->
+<header id="top-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-icon">⌨</span>
+      <div>
+        <div class="logo-title">CS Class XI</div>
+        <div class="logo-sub">Complete Study Guide</div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="#" onclick="showPage('home')" class="nav-link active" id="nav-home">Home</a>
+      <a href="#" onclick="showPage('notes')" class="nav-link" id="nav-notes">Notes</a>
+      <a href="#" onclick="showPage('quiz')" class="nav-link" id="nav-quiz">Quiz</a>
+      <a href="#" onclick="showPage('contact')" class="nav-link" id="nav-contact">Contact</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMobileNav()">&#9776;</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('home');toggleMobileNav()">Home</a>
+    <a href="#" onclick="showPage('notes');toggleMobileNav()">Notes</a>
+    <a href="#" onclick="showPage('quiz');toggleMobileNav()">Quiz</a>
+    <a href="#" onclick="showPage('contact');toggleMobileNav()">Contact</a>
+  </div>
+</header>
+
+<!-- ========== HOME PAGE ========== -->
+<div id="page-home" class="page active">
+  <section class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">Class XI · Computer Science · Complete Course</div>
+      <h1 class="hero-title">Master<br><span class="accent">Computer</span><br>Science</h1>
+      <p class="hero-desc">11 Chapters · Short & Long Notes · MCQ Quiz System · Exam Ready</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('notes')">📚 Start Studying</button>
+        <button class="btn-outline" onclick="showPage('quiz')">🧠 Take a Quiz</button>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card"><span class="stat-num">11</span><span class="stat-label">Chapters</span></div>
+      <div class="stat-card"><span class="stat-num">60+</span><span class="stat-label">MCQs</span></div>
+      <div class="stat-card"><span class="stat-num">100%</span><span class="stat-label">Exam Ready</span></div>
+    </div>
+  </section>
+
+  <section class="chapters-overview">
+    <h2 class="section-title">All Chapters</h2>
+    <div class="chapters-grid">
+      <div class="chapter-card" onclick="openChapter(1)">
+        <div class="ch-num">01</div>
+        <div class="ch-icon">💡</div>
+        <h3>Introduction to IT</h3>
+        <p>Computers, IT, Applications, Types</p>
+        <span class="ch-badge">Theory</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(2)">
+        <div class="ch-num">02</div>
+        <div class="ch-icon">📜</div>
+        <h3>History of Computers</h3>
+        <p>Generations, Abacus to ENIAC</p>
+        <span class="ch-badge">History</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(3)">
+        <div class="ch-num">03</div>
+        <div class="ch-icon">🖥️</div>
+        <h3>Digital Computer Systems</h3>
+        <p>CPU, RAM, ROM, Motherboard, Bus</p>
+        <span class="ch-badge">Hardware</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(4)">
+        <div class="ch-num">04</div>
+        <div class="ch-icon">⌨️</div>
+        <h3>Input/Output Devices</h3>
+        <p>Keyboard, Mouse, Monitor, Printers</p>
+        <span class="ch-badge">Devices</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(5)">
+        <div class="ch-num">05</div>
+        <div class="ch-icon">💾</div>
+        <h3>Storage Devices</h3>
+        <p>HDD, SSD, CD, DVD, Flash</p>
+        <span class="ch-badge">Storage</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(6)">
+        <div class="ch-num">06</div>
+        <div class="ch-icon">🧩</div>
+        <h3>Computer Software</h3>
+        <p>OS, Application, Programming Lang.</p>
+        <span class="ch-badge">Software</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(7)">
+        <div class="ch-num">07</div>
+        <div class="ch-icon">🔢</div>
+        <h3>Data Representation</h3>
+        <p>Bits, Bytes, ASCII, Unicode, BCD</p>
+        <span class="ch-badge">Data</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(8)">
+        <div class="ch-num">08</div>
+        <div class="ch-icon">📡</div>
+        <h3>Data Communication</h3>
+        <p>Signals, Modem, Cables, Modes</p>
+        <span class="ch-badge">Comms</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(9)">
+        <div class="ch-num">09</div>
+        <div class="ch-icon">🌐</div>
+        <h3>Computer Networking</h3>
+        <p>LAN, WAN, Topology, Devices</p>
+        <span class="ch-badge">Network</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(10)">
+        <div class="ch-num">10</div>
+        <div class="ch-icon">🔗</div>
+        <h3>The Internet</h3>
+        <p>WWW, HTTP, URL, Browsers, DNS</p>
+        <span class="ch-badge">Internet</span>
+      </div>
+      <div class="chapter-card" onclick="openChapter(11)">
+        <div class="ch-num">11</div>
+        <div class="ch-icon">🔒</div>
+        <h3>Security & Copyright</h3>
+        <p>Viruses, Hacking, Firewall, Law</p>
+        <span class="ch-badge">Security</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== NOTES PAGE ========== -->
+<div id="page-notes" class="page">
+  <div class="notes-layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">📖 Chapters</div>
+      <ul class="sidebar-list" id="chapterSidebar">
+        <li onclick="openChapter(1)" id="sitem-1">Ch 1: Intro to IT</li>
+        <li onclick="openChapter(2)" id="sitem-2">Ch 2: History</li>
+        <li onclick="openChapter(3)" id="sitem-3">Ch 3: Digital Systems</li>
+        <li onclick="openChapter(4)" id="sitem-4">Ch 4: I/O Devices</li>
+        <li onclick="openChapter(5)" id="sitem-5">Ch 5: Storage</li>
+        <li onclick="openChapter(6)" id="sitem-6">Ch 6: Software</li>
+        <li onclick="openChapter(7)" id="sitem-7">Ch 7: Data Representation</li>
+        <li onclick="openChapter(8)" id="sitem-8">Ch 8: Data Communication</li>
+        <li onclick="openChapter(9)" id="sitem-9">Ch 9: Networking</li>
+        <li onclick="openChapter(10)" id="sitem-10">Ch 10: Internet</li>
+        <li onclick="openChapter(11)" id="sitem-11">Ch 11: Security</li>
+      </ul>
+    </aside>
+    <main class="notes-content" id="notesContent">
+      <div class="select-prompt">
+        <div class="select-icon">📚</div>
+        <p>Select a chapter from the sidebar to view notes.</p>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ========== QUIZ PAGE ========== -->
+<div id="page-quiz" class="page">
+  <div class="quiz-container">
+    <!-- Chapter Selection -->
+    <div id="quiz-select-screen">
+      <h2 class="quiz-title">🧠 MCQ Quiz</h2>
+      <p class="quiz-subtitle">Select a chapter or take an All Chapters quiz</p>
+      <div class="quiz-ch-grid">
+        <div class="quiz-ch-card" onclick="startQuiz('all')">
+          <span class="qch-icon">🎯</span>
+          <span>All Chapters</span>
+          <span class="qch-count">60 MCQs</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(1)">
+          <span class="qch-icon">💡</span>
+          <span>Chapter 1</span>
+          <span class="qch-count">Intro to IT</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(2)">
+          <span class="qch-icon">📜</span>
+          <span>Chapter 2</span>
+          <span class="qch-count">History</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(3)">
+          <span class="qch-icon">🖥️</span>
+          <span>Chapter 3</span>
+          <span class="qch-count">Digital Systems</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(4)">
+          <span class="qch-icon">⌨️</span>
+          <span>Chapter 4</span>
+          <span class="qch-count">I/O Devices</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(5)">
+          <span class="qch-icon">💾</span>
+          <span>Chapter 5</span>
+          <span class="qch-count">Storage</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(6)">
+          <span class="qch-icon">🧩</span>
+          <span>Chapter 6</span>
+          <span class="qch-count">Software</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(7)">
+          <span class="qch-icon">🔢</span>
+          <span>Chapter 7</span>
+          <span class="qch-count">Data Rep.</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(8)">
+          <span class="qch-icon">📡</span>
+          <span>Chapter 8</span>
+          <span class="qch-count">Data Comm.</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(9)">
+          <span class="qch-icon">🌐</span>
+          <span>Chapter 9</span>
+          <span class="qch-count">Networking</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(10)">
+          <span class="qch-icon">🔗</span>
+          <span>Chapter 10</span>
+          <span class="qch-count">Internet</span>
+        </div>
+        <div class="quiz-ch-card" onclick="startQuiz(11)">
+          <span class="qch-icon">🔒</span>
+          <span>Chapter 11</span>
+          <span class="qch-count">Security</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz Active Screen -->
+    <div id="quiz-active-screen" style="display:none;">
+      <div class="quiz-header-bar">
+        <div class="quiz-progress-info">
+          <span id="q-current">Q 1</span> / <span id="q-total">20</span>
+        </div>
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        <button class="btn-outline small" onclick="exitQuiz()">✕ Exit</button>
+      </div>
+      <div class="question-card" id="questionCard">
+        <div class="q-number" id="qNumber">Question 1</div>
+        <div class="q-text" id="qText"></div>
+        <div class="q-options" id="qOptions"></div>
+        <div class="q-feedback" id="qFeedback"></div>
+      </div>
+      <div class="quiz-nav-btns">
+        <button class="btn-primary" id="nextBtn" onclick="nextQuestion()" style="display:none;">Next →</button>
+        <button class="btn-primary" id="submitBtn" onclick="submitQuiz()" style="display:none;">Submit Quiz</button>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="quiz-result-screen" style="display:none;">
+      <div class="result-card">
+        <div class="result-trophy" id="resultTrophy">🏆</div>
+        <h2 class="result-title">Quiz Complete!</h2>
+        <div class="result-stats">
+          <div class="rstat correct">
+            <span class="rstat-num" id="rCorrect">0</span>
+            <span class="rstat-lbl">✔ Correct</span>
+          </div>
+          <div class="rstat wrong">
+            <span class="rstat-num" id="rWrong">0</span>
+            <span class="rstat-lbl">✘ Wrong</span>
+          </div>
+          <div class="rstat total">
+            <span class="rstat-num" id="rTotal">0</span>
+            <span class="rstat-lbl">Total</span>
+          </div>
+        </div>
+        <div class="result-score-circle">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#1e293b" stroke-width="10"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="var(--accent)" stroke-width="10"
+              stroke-dasharray="314" stroke-dashoffset="314" id="scoreCircle"
+              stroke-linecap="round" transform="rotate(-90 60 60)"/>
+          </svg>
+          <div class="score-pct" id="scorePct">0%</div>
+        </div>
+        <div class="result-grade" id="resultGrade"></div>
+        <div class="result-btns">
+          <button class="btn-primary" onclick="retryQuiz()">🔄 Retry</button>
+          <button class="btn-outline" onclick="exitQuiz()">📚 Back to Chapters</button>
+        </div>
+        <div class="result-review" id="resultReview"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== CONTACT PAGE ========== -->
+<div id="page-contact" class="page">
+  <div class="contact-container">
+    <h2 class="contact-title">📞 Contact</h2>
+    <p class="contact-sub">Reach out for questions, feedback, or support</p>
+    <div class="contact-cards">
+      <a href="https://www.instagram.com/musharib_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contact-card insta">
+        <div class="ccard-icon">📸</div>
+        <div class="ccard-platform">Instagram</div>
+        <div class="ccard-handle">@musharib_</div>
+        <div class="ccard-action">Follow →</div>
+      </a>
+      <a href="mailto:musharibramzan950@gmail.com" class="contact-card gmail">
+        <div class="ccard-icon">✉️</div>
+        <div class="ccard-platform">Gmail</div>
+        <div class="ccard-handle">musharibramzan950@gmail.com</div>
+        <div class="ccard-action">Send Email →</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>CS Class XI Study Guide</span>
+    <span class="footer-sep">·</span>
+    <span>Made for exam success 🎯</span>
+    <span class="footer-sep">·</span>
+    <a href="https://www.instagram.com/musharib_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">@musharib_</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
